@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-11-24",
+  "updated": "2026-12-27",
   "notes": [
     "vis: 0 = never visited, 1 = visited before 2026, 2 = visited during the current itinerary.",
     "Any NEW future first-time visits in this itinerary should also use vis: 2.",
@@ -293,14 +293,28 @@
     },
     {
       "cou": "Bangladesh",
-      "vis": 0,
-      "ord": -1,
+      "vis": 2,
+      "ord": 21,
       "con": "Asia",
       "lat": 23.6849,
       "lon": 90.3563,
       "ind": 1,
-      "bok": 0,
-      "clk": 0
+      "bok": 1,
+      "clk": 0,
+      "visits": [
+        {
+          "date": "2026-12-27",
+          "precision": "day",
+          "sequence": 151,
+          "orderCertain": false,
+          "status": "visited",
+          "source": "Owner reported Bangladesh visit on December 27, 2026, and requested publication on both What's Next websites.",
+          "reviewPeriod": "2026",
+          "reviewOrder": 23,
+          "firstVisit": true,
+          "firstVisitSource": "Owner-confirmed first visit, December 27, 2026."
+        }
+      ]
     },
     {
       "cou": "Barbados",
@@ -2110,7 +2124,7 @@
     {
       "cou": "Maldives",
       "vis": 0,
-      "ord": 22,
+      "ord": -1,
       "con": "Asia",
       "lat": 3.2028,
       "lon": 73.2207,
@@ -2480,8 +2494,8 @@
           "sequence": 31,
           "orderCertain": false,
           "status": "visited",
-          "source": "Owner-reported Nepal stay, November 9 through December 31, 2026, in project conversation on 2026-11-24",
-          "endDate": "2026-12-31",
+          "source": "Owner confirmed Nepal departure on December 27, 2026, in What's Next Sam/Asher update.",
+          "endDate": "2026-12-27",
           "reviewPeriod": "2026",
           "reviewOrder": 22,
           "firstVisit": true,
@@ -3375,13 +3389,23 @@
     {
       "cou": "Sri Lanka",
       "vis": 0,
-      "ord": 21,
+      "ord": 22,
       "con": "Asia",
       "lat": 7.8731,
       "lon": 80.7718,
       "ind": 1,
       "bok": 0,
-      "clk": 0
+      "clk": 0,
+      "visits": [
+        {
+          "date": "2027-01-01",
+          "precision": "day",
+          "sequence": 152,
+          "orderCertain": false,
+          "status": "planned",
+          "source": "Owner confirmed intended arrival in Sri Lanka on January 1, 2027, in What's Next Sam/Asher update."
+        }
+      ]
     },
     {
       "cou": "St Maarten (Netherlands)",
@@ -4225,6 +4249,6 @@
       ]
     }
   ],
-  "nextCountry": "Sri Lanka",
-  "nextData": ""
+  "nextCountry": "Bangladesh",
+  "nextData": "2026-12-27"
 }
