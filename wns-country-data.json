@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-27",
+  "updated": "2026-12-30",
   "notes": [
     "vis: 0 = never visited, 1 = visited before 2026, 2 = visited during the current itinerary.",
     "Any NEW future first-time visits in this itinerary should also use vis: 2.",
@@ -402,6 +402,17 @@
       "lat": 9.3077,
       "lon": 2.3158,
       "ind": 1,
+      "bok": 0,
+      "clk": 0
+    },
+    {
+      "cou": "Bermuda (UK)",
+      "vis": 0,
+      "ord": -1,
+      "con": "(Island)",
+      "lat": 32.3167,
+      "lon": -64.7667,
+      "ind": 0,
       "bok": 0,
       "clk": 0
     },
