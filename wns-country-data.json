@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-30",
+  "updated": "2027-01-02",
   "notes": [
     "vis: 0 = never visited, 1 = visited before 2026, 2 = visited during the current itinerary.",
     "Any NEW future first-time visits in this itinerary should also use vis: 2.",
@@ -3399,7 +3399,7 @@
     },
     {
       "cou": "Sri Lanka",
-      "vis": 0,
+      "vis": 2,
       "ord": 22,
       "con": "Asia",
       "lat": 7.8731,
@@ -3413,8 +3413,10 @@
           "precision": "day",
           "sequence": 152,
           "orderCertain": false,
-          "status": "planned",
-          "source": "Owner confirmed intended arrival in Sri Lanka on January 1, 2027, in What's Next Sam/Asher update."
+          "status": "visited",
+          "source": "Owner confirmed presence in Sri Lanka on January 2, 2027. January 1 is the reported local arrival date of the booked flight to Colombo.",
+          "firstVisit": true,
+          "firstVisitSource": "Owner confirmed the stay following the planned first visit to Sri Lanka."
         }
       ]
     },
@@ -4260,6 +4262,6 @@
       ]
     }
   ],
-  "nextCountry": "Bangladesh",
-  "nextData": "2026-12-27"
+  "nextCountry": "",
+  "nextData": ""
 }
